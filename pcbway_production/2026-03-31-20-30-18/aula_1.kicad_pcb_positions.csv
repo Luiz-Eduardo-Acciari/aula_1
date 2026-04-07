@@ -1,0 +1,5 @@
+﻿pos_x,pos_y,rotation,side,designator,mpn,pack,footprint,value,mount_type
+189.2225,-67.535,90.0,top,J1,,,"PhoenixContact_MSTB_2,5_2-GF-5,08_1x02_P5.08mm_Horizontal_ThreadedFlange_MountHole",Screw_Terminal_01x02,tht
+180.0,-59.0,180.0,top,LED1,,,LED_D5.0mm_IRGrey,LD271,tht
+167.07,-72.09,90.0,top,R1,RC0603FR-071K1L,,R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal,1.1k_0603,tht
+174.395,-70.7025,0.0,top,SW1,,,SW_DIP_SPSTx01_Slide_6.7x4.1mm_W7.62mm_P2.54mm_LowProfile,SW_DIP_x01,tht

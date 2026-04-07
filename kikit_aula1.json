@@ -1,0 +1,37 @@
+{
+    "source": {
+        "tolerance": "5mm"
+    },
+    "tabs": {
+        "type": "full"
+    },
+    "cuts": {
+        "type": "vcuts",
+        "clearance": "0.5mm"
+    },
+    "framing": {
+        "type": "frame",
+        "hspace": "1mm",
+        "vspace": "1mm",
+        "width": "5mm",
+        "cuts": "v"
+    },
+    "fiducials": {
+        "type": "3fid",
+        "hoffset": "15mm",
+        "voffset": "8mm",
+        "opening": "2mm"
+    },
+    "text": {
+        "type": "simple",
+        "hoffset": "-15mm",
+        "voffset": "-4mm",
+        "width": "2mm",
+        "height": "2mm",
+        "thickness": "0.4mm",
+        "hjustify": "right",
+        "vjustify": "bottom",
+        "text": "ODA_vBOX ->",
+        "anchor": "br"
+    }
+}

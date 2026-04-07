@@ -1,0 +1,284 @@
+03-31 20:54:50 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 409:Plugin executed on: 'win32'
+03-31 20:54:50 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 410:Plugin executed with python version: '3.11.5 (main, Sep 17 2025, 01:04:48) [MSC v.1944 64 bit (AMD64)]'
+03-31 20:54:50 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 411:KiCad build version: 9.0.5
+03-31 20:54:50 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 412:Plugin version: 4.0.3
+03-31 20:54:50 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 413:Frame repr: <wx._core.Frame object at 0x000001AA65A1C430>
+03-31 20:54:50 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 437:Preparing replicator with R5 as a reference
+03-31 20:54:50 com_github_MitjaNemec_ReplicateLayout.replicate_layout 117:getting a list of all footprints on board
+03-31 20:54:50 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 485:source anchor footprint is 'R5'
+Located on: ['/Circuito4/']
+With filenames: ['untitled.kicad_sch']
+With sheet_id:['/Circuito4/']
+03-31 20:54:50 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 492:Corresponding footprints are 
+[('R5', ['/Circuito4/']), ('R4', ['/Circuito3/']), ('R3', ['/Circuito2/']), ('R2', ['/Circuito1/']), ('R1', ['/Circuito/'])]
+03-31 20:54:50 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 504:Showing dialog
+03-31 20:54:50 com_github_MitjaNemec_ReplicateLayout.replicate_layout 472:constructing a list of sheets suitable for replication on level:'/Circuito4/', file:'untitled.kicad_sch'
+03-31 20:54:50 com_github_MitjaNemec_ReplicateLayout.replicate_layout 509:suitable sheets are:[['/Circuito/'], ['/Circuito1/'], ['/Circuito2/'], ['/Circuito3/']]
+03-31 20:54:50 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1512:Level selected: ['/Circuito4/']
+03-31 20:54:50 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1336:Filtering list of tracks
+03-31 20:54:50 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 510:Toolbar position: wx.Point(1876, 98)
+03-31 20:54:50 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 515:Dialog position: wx.Point(1437, 98)
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 472:constructing a list of sheets suitable for replication on level:'/Circuito4/', file:'untitled.kicad_sch'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 509:suitable sheets are:[['/Circuito/'], ['/Circuito1/'], ['/Circuito2/'], ['/Circuito3/']]
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 248:Replicating layout
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 288:Starting replication of sheets: [['/Circuito/'], ['/Circuito1/'], ['/Circuito2/'], ['/Circuito3/']]
+on level: ['/Circuito4/']
+with tracks=True, zone=True, text=True, text=True, intersecting=False, remove=False, locked footprints=False, group_only=False
+03-31 20:55:24 root 340:updating GUI message: 'Preparing for replication'
+03-31 20:55:24 root 345:updating GUI with: 0
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 358:Getting the list of source footprints
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 368:Getting the list of all the remaining footprints
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 375:Getting source tracks
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1336:Filtering list of tracks
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 379:Getting source zones
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 383:Getting source text items
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 387:Getting source drawing items
+03-31 20:55:24 root 340:updating GUI message: 'Replicating footprints'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 863:Replicating footprints
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 870:Replicating footprints on sheet ['/Circuito/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 888:Replicating footprint: 'SW5'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'A5287557-FC12-419D-B650-2DB2DAB1F98B'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'A5287557-FC12-419D-B650-2DB2DAB1F98B'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 895:found match in dst footprint: 'SW1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:86e2a28a-9af1-4fab-af85-734a197eb76d
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:867993c2-76c8-4637-8673-656cac985e89
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:3ab3e7c7-f1e5-4f7d-9652-e6c48b2ab911
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:d9109bdc-d47d-44a6-9abd-6f480cf4d88b
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:35e41755-8eb5-496a-8f22-749a19c5748b
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:d4ad9c78-7379-43f5-a799-18ae43ec9ccc
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:2b7078ff-ff1b-4d2e-b341-6c337e83abd8
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:e5fceaa4-1183-46c5-b036-72306ee6144e
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 888:Replicating footprint: 'R5'
+03-31 20:55:24 root 345:updating GUI with: 12
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 895:found match in dst footprint: 'R1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:2cc03e9e-192d-43df-a8a9-502fae809680
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:db63f177-4039-46bf-857d-56da02ed23e2
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:3ef80730-6c1c-4889-851d-bc0bb58f2866
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:5d6cad48-c256-4e83-a062-42ed452b15b9
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:b791457e-01b8-4e22-aff4-b9dca3dc2ed2
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:6f2d38ad-f286-4c87-b031-8ec5ce315929
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 888:Replicating footprint: 'LED5'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'F9D893FC-EE35-481C-AA86-9970A8B322CE'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'F9D893FC-EE35-481C-AA86-9970A8B322CE'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 895:found match in dst footprint: 'LED1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:781ac83e-d444-48b0-89a1-dba39be01122
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:a707b84d-208b-4a26-8295-54d1b8fff54c
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:b142ad2a-8722-4855-92f3-48fc1cb8966f
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:e1c7aae6-8c98-47a7-ab9a-1f8e45e5285e
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:8fc14b13-67f9-4b41-b033-0b6ce2bac4d9
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:3c3f14ca-a692-4e2f-9eca-e556d52627e8
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 888:Replicating footprint: 'J5'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: '87256E6A-E43B-49DB-9550-1114573B883D'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: '87256E6A-E43B-49DB-9550-1114573B883D'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 895:found match in dst footprint: 'J1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:300e3d18-9ba0-410b-9a23-a145bf2d4c9f
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:671f7cbc-a735-480c-89c2-82a74ecd71af
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:3c85fcd3-6089-48ac-a2ea-95efec66c76e
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:14c21e8f-0ac6-4339-95a4-05044b8414c0
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:df28dcbf-8a14-4955-9bd9-c9460995f1d9
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:273c1e77-3d8c-4e13-b76f-0928b7e2c736
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 870:Replicating footprints on sheet ['/Circuito1/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 888:Replicating footprint: 'SW5'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'A5287557-FC12-419D-B650-2DB2DAB1F98B'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'A5287557-FC12-419D-B650-2DB2DAB1F98B'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 895:found match in dst footprint: 'SW2'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:86e2a28a-9af1-4fab-af85-734a197eb76d
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:25042ad9-def4-4018-a543-5e57a0038367
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:3ab3e7c7-f1e5-4f7d-9652-e6c48b2ab911
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:08ca7a38-66b2-4f96-94e8-2654dc3e5488
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:35e41755-8eb5-496a-8f22-749a19c5748b
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:9ea7470b-2da3-4497-90f1-683aaaa8b023
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:2b7078ff-ff1b-4d2e-b341-6c337e83abd8
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:8f6c7ca9-7d75-4dcd-8673-f345ffd979e0
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 888:Replicating footprint: 'R5'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 895:found match in dst footprint: 'R2'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:2cc03e9e-192d-43df-a8a9-502fae809680
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:6b157331-7c41-45fe-95f2-38cc62d72e38
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:3ef80730-6c1c-4889-851d-bc0bb58f2866
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:d4a7f55a-fb06-48d5-a6b2-9d84459ca7bc
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:b791457e-01b8-4e22-aff4-b9dca3dc2ed2
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:08f6106b-b8a3-4645-86bb-76ae95c89b5d
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 888:Replicating footprint: 'LED5'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'F9D893FC-EE35-481C-AA86-9970A8B322CE'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'F9D893FC-EE35-481C-AA86-9970A8B322CE'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 895:found match in dst footprint: 'LED2'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:781ac83e-d444-48b0-89a1-dba39be01122
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:a0fe2ecf-d984-4d60-8f06-cf6a6c017ec1
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:b142ad2a-8722-4855-92f3-48fc1cb8966f
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:d70ee483-2d34-434f-a72d-d82eee182379
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:8fc14b13-67f9-4b41-b033-0b6ce2bac4d9
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:1b108d1d-93a4-4531-81d9-cd754dba3e01
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 888:Replicating footprint: 'J5'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: '87256E6A-E43B-49DB-9550-1114573B883D'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: '87256E6A-E43B-49DB-9550-1114573B883D'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 895:found match in dst footprint: 'J2'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:300e3d18-9ba0-410b-9a23-a145bf2d4c9f
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:d1b5067d-1fc4-42ea-bad1-ea59a5c85a82
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:3c85fcd3-6089-48ac-a2ea-95efec66c76e
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:c20f4759-4cd6-453d-a12d-d6868b8e270b
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:df28dcbf-8a14-4955-9bd9-c9460995f1d9
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:4e43e68d-6f4b-494e-96b2-cab2ea75f649
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 870:Replicating footprints on sheet ['/Circuito2/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 888:Replicating footprint: 'SW5'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'A5287557-FC12-419D-B650-2DB2DAB1F98B'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'A5287557-FC12-419D-B650-2DB2DAB1F98B'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 895:found match in dst footprint: 'SW3'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:86e2a28a-9af1-4fab-af85-734a197eb76d
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:7c87e880-3165-45fd-8c12-68815f258942
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:3ab3e7c7-f1e5-4f7d-9652-e6c48b2ab911
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:593b790d-cbc5-48ad-b542-25c8dbc8d605
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:35e41755-8eb5-496a-8f22-749a19c5748b
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:72e5b470-e60c-4e3a-a720-31ea28e9acb7
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:2b7078ff-ff1b-4d2e-b341-6c337e83abd8
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:373e976e-1f45-450f-8541-f909094362c4
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 888:Replicating footprint: 'R5'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 895:found match in dst footprint: 'R3'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:2cc03e9e-192d-43df-a8a9-502fae809680
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:5ab4e8ea-91ef-4394-b19b-b789dc6c40fe
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:3ef80730-6c1c-4889-851d-bc0bb58f2866
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:6f3df7b7-0454-4995-a09b-867788ae701b
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:b791457e-01b8-4e22-aff4-b9dca3dc2ed2
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:e99e4256-a36b-45cf-a71e-a6f384be0ba2
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 888:Replicating footprint: 'LED5'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'F9D893FC-EE35-481C-AA86-9970A8B322CE'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'F9D893FC-EE35-481C-AA86-9970A8B322CE'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 895:found match in dst footprint: 'LED3'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:781ac83e-d444-48b0-89a1-dba39be01122
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:42ef7052-0ee6-4257-ba89-3ed9fdd32a12
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:b142ad2a-8722-4855-92f3-48fc1cb8966f
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:d674125b-832f-455e-b4f5-b41c838e58cf
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:8fc14b13-67f9-4b41-b033-0b6ce2bac4d9
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:d4abffcc-b53c-482f-8836-b3b080d46133
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 888:Replicating footprint: 'J5'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: '87256E6A-E43B-49DB-9550-1114573B883D'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: '87256E6A-E43B-49DB-9550-1114573B883D'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 895:found match in dst footprint: 'J3'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:300e3d18-9ba0-410b-9a23-a145bf2d4c9f
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:cdac8a3b-98b6-473a-a264-d183d1d801e1
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:3c85fcd3-6089-48ac-a2ea-95efec66c76e
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:4779788d-6140-45f6-85d2-781cd649965e
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:df28dcbf-8a14-4955-9bd9-c9460995f1d9
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:47cec24d-93a4-41ed-a90a-47b7d5b5d3d7
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 870:Replicating footprints on sheet ['/Circuito3/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 888:Replicating footprint: 'SW5'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'A5287557-FC12-419D-B650-2DB2DAB1F98B'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'A5287557-FC12-419D-B650-2DB2DAB1F98B'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 895:found match in dst footprint: 'SW4'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:86e2a28a-9af1-4fab-af85-734a197eb76d
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:50d646b0-7d48-46d8-926c-a5e324b0ce6c
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:3ab3e7c7-f1e5-4f7d-9652-e6c48b2ab911
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:98fad9ba-6803-4bb7-b48a-11450ef73322
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:35e41755-8eb5-496a-8f22-749a19c5748b
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:2f229a6b-37d5-4dac-a09f-4b406671b675
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:2b7078ff-ff1b-4d2e-b341-6c337e83abd8
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:62d33ed6-0ad7-4446-8054-88cc40c67e6d
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 888:Replicating footprint: 'R5'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 895:found match in dst footprint: 'R4'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:2cc03e9e-192d-43df-a8a9-502fae809680
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:5224460e-37a0-407e-8880-8f455ca64859
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:3ef80730-6c1c-4889-851d-bc0bb58f2866
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:d6b0f0fa-6c42-4e3f-9390-136f925ca97d
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:b791457e-01b8-4e22-aff4-b9dca3dc2ed2
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:75073159-2882-4900-a888-132757005749
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 888:Replicating footprint: 'LED5'
+03-31 20:55:24 root 345:updating GUI with: 93
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'F9D893FC-EE35-481C-AA86-9970A8B322CE'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'F9D893FC-EE35-481C-AA86-9970A8B322CE'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 895:found match in dst footprint: 'LED4'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:781ac83e-d444-48b0-89a1-dba39be01122
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:11475e9d-baaa-4474-ab9f-d5621252561f
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:b142ad2a-8722-4855-92f3-48fc1cb8966f
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:c3bb5e6f-873b-421a-a6a5-d465379bb693
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:8fc14b13-67f9-4b41-b033-0b6ce2bac4d9
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:98787b05-0987-4516-8ba0-31f78cc2a099
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 888:Replicating footprint: 'J5'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: '87256E6A-E43B-49DB-9550-1114573B883D'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: '87256E6A-E43B-49DB-9550-1114573B883D'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 895:found match in dst footprint: 'J4'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:300e3d18-9ba0-410b-9a23-a145bf2d4c9f
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:a6c8d5a5-22f9-4497-9228-517edd6816fb
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:3c85fcd3-6089-48ac-a2ea-95efec66c76e
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:c1b8aa9d-1d8c-49b9-868d-01c59c35a59d
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 990:Src text UUid:df28dcbf-8a14-4955-9bd9-c9460995f1d9
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 991:Dst text UUid:c2fa71c9-cbe2-4f75-b88d-db72688ab0d0
+03-31 20:55:24 root 340:updating GUI message: 'Replicating tracks'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1014:Replicating tracks
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1020:Replicating tracks on sheet ['/Circuito/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 792:Net pairs for sheet ['/Circuito/'] :[('+3.3V', '+3.3V'), ('', ''), ('Net-(LED5-A)', 'Net-(LED1-A)'), ('Net-(R5-Pad1)', 'Net-(R1-Pad1)'), ('GND', 'GND')]
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1020:Replicating tracks on sheet ['/Circuito1/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 792:Net pairs for sheet ['/Circuito1/'] :[('Net-(R5-Pad1)', 'Net-(R2-Pad1)'), ('+3.3V', '+3.3V'), ('', ''), ('Net-(LED5-A)', 'Net-(LED2-A)'), ('GND', 'GND')]
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1020:Replicating tracks on sheet ['/Circuito2/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 792:Net pairs for sheet ['/Circuito2/'] :[('+3.3V', '+3.3V'), ('', ''), ('Net-(R5-Pad1)', 'Net-(R3-Pad1)'), ('GND', 'GND'), ('Net-(LED5-A)', 'Net-(LED3-A)')]
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1020:Replicating tracks on sheet ['/Circuito3/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 792:Net pairs for sheet ['/Circuito3/'] :[('+3.3V', '+3.3V'), ('', ''), ('Net-(R5-Pad1)', 'Net-(R4-Pad1)'), ('Net-(LED5-A)', 'Net-(LED4-A)'), ('GND', 'GND')]
+03-31 20:55:24 root 340:updating GUI message: 'Replicating zones'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1084:Replicating zones
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1091:Replicating zones on sheet ['/Circuito/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 792:Net pairs for sheet ['/Circuito/'] :[('+3.3V', '+3.3V'), ('', ''), ('Net-(LED5-A)', 'Net-(LED1-A)'), ('Net-(R5-Pad1)', 'Net-(R1-Pad1)'), ('GND', 'GND')]
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1091:Replicating zones on sheet ['/Circuito1/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 792:Net pairs for sheet ['/Circuito1/'] :[('Net-(R5-Pad1)', 'Net-(R2-Pad1)'), ('+3.3V', '+3.3V'), ('', ''), ('Net-(LED5-A)', 'Net-(LED2-A)'), ('GND', 'GND')]
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1091:Replicating zones on sheet ['/Circuito2/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 792:Net pairs for sheet ['/Circuito2/'] :[('+3.3V', '+3.3V'), ('', ''), ('Net-(R5-Pad1)', 'Net-(R3-Pad1)'), ('GND', 'GND'), ('Net-(LED5-A)', 'Net-(LED3-A)')]
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1091:Replicating zones on sheet ['/Circuito3/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 792:Net pairs for sheet ['/Circuito3/'] :[('+3.3V', '+3.3V'), ('', ''), ('Net-(R5-Pad1)', 'Net-(R4-Pad1)'), ('Net-(LED5-A)', 'Net-(LED4-A)'), ('GND', 'GND')]
+03-31 20:55:24 root 340:updating GUI message: 'Replicating text'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1173:Replicating text
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1180:Replicating text on sheet ['/Circuito/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1180:Replicating text on sheet ['/Circuito1/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1180:Replicating text on sheet ['/Circuito2/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1180:Replicating text on sheet ['/Circuito3/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 root 340:updating GUI message: 'Replicating drawings'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1224:Replicating drawings
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1230:Replicating drawings on sheet ['/Circuito/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1230:Replicating drawings on sheet ['/Circuito1/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1230:Replicating drawings on sheet ['/Circuito2/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 1230:Replicating drawings on sheet ['/Circuito3/']
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 835:Src fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.replicate_layout 839:Dst fp.id: 'D499D60A-A54E-4F3D-947C-EDCC4D9AAAA1'
+03-31 20:55:24 com_github_MitjaNemec_ReplicateLayout.action_replicate_layout 264:Replication complete

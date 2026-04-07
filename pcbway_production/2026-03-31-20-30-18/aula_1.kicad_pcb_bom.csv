@@ -1,0 +1,5 @@
+﻿Designator,Quantity,Value,Footprint,Package,MPN,DNP,Mount_Type,Description,Specifications,Manufacturer,Display,JLCPCB ID
+J1,1,Screw_Terminal_01x02,"PhoenixContact_MSTB_2,5_2-GF-5,08_1x02_P5.08mm_Horizontal_ThreadedFlange_MountHole",,,,tht,"Generic screw terminal, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)",,,,
+LED1,1,LD271,LED_D5.0mm_IRGrey,,,,tht,"940nm IR-LED, 5mm",,,,
+R1,1,1.1k_0603,R_Axial_DIN0411_L9.9mm_D3.6mm_P15.24mm_Horizontal,,RC0603FR-071K1L,,tht,"1K1, 1%, 1/10W, 0603","1K1, 1%, 1/10W, 0603",Yageo,1k,C22764
+SW1,1,SW_DIP_x01,SW_DIP_SPSTx01_Slide_6.7x4.1mm_W7.62mm_P2.54mm_LowProfile,,,,tht,"1x DIP Switch, Single Pole Single Throw (SPST) switch, small symbol",,,,
